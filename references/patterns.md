@@ -194,6 +194,98 @@ const glassColors = getGlassColors(isDarkMode, theme);
 
 ---
 
+## List Pattern
+
+### Basic List Item
+```typescript
+<Box
+  sx={{
+    display: 'flex',
+    alignItems: 'center',
+    gap: 1.5,
+    p: 1.5,
+    borderRadius: BORDER_RADIUS.md,
+    backgroundColor: glassColors.glassBg,
+    border: `1px solid ${glassColors.glassBorder}`,
+    cursor: 'pointer',
+    transition: 'all 0.2s ease',
+    '&:hover': {
+      backgroundColor: glassColors.glassBgHover,
+    },
+  }}
+  onClick={() => handleSelect(item)}
+>
+  {/* Icon */}
+  <Box
+    sx={{
+      width: 40,
+      height: 40,
+      borderRadius: BORDER_RADIUS.sm,
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      background: `linear-gradient(135deg, ${theme.colors.primary} 0%, ${theme.colors.secondary} 100%)`,
+    }}
+  >
+    <ItemIcon sx={{ color: '#fff' }} />
+  </Box>
+  
+  {/* Text */}
+  <Box sx={{ flex: 1 }}>
+    <Typography sx={{ fontWeight: 600, color: glassColors.textOnCard }}>
+      {item.name}
+    </Typography>
+    <Typography sx={{ fontSize: '0.85rem', color: glassColors.textOnCardSecondary }}>
+      {item.description}
+    </Typography>
+  </Box>
+</Box>
+```
+
+---
+
+## Icon Badge Pattern
+
+### Gradient Icon Badge (Small - 36x36)
+```typescript
+<Box
+  sx={{
+    width: 36,
+    height: 36,
+    borderRadius: BORDER_RADIUS.sm,
+    background: `linear-gradient(135deg, ${theme.colors.primary} 0%, ${theme.colors.secondary} 100%)`,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    boxShadow: `0 4px 12px ${alpha(theme.colors.primary, 0.3)}`,
+  }}
+>
+  <IconComponent sx={{ color: '#fff', fontSize: 20 }} />
+</Box>
+```
+
+### Large Icon Badge (80x80 - für Modals)
+```typescript
+<Box
+  sx={{
+    width: 80,
+    height: 80,
+    borderRadius: '50%', // BORDER_RADIUS.round
+    background: `linear-gradient(135deg, ${theme.colors.primary} 0%, ${theme.colors.secondary} 100%)`,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    mx: 'auto',
+    mb: 3,
+    boxShadow: `0 8px 32px ${alpha(theme.colors.primary, 0.4)}`,
+  }}
+>
+  <IconComponent sx={{ color: '#fff', fontSize: 40 }} />
+</Box>
+```
+
+---
+
 ## Hooks Pattern
 
 ### Standard Component Setup

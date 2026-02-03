@@ -2,7 +2,7 @@
 
 **IMMER hier nachschauen bevor du etwas Neues baust!**
 
-## Core Components
+## 🪟 Modals & Dialogs
 
 ### AppModal ⭐ WICHTIGSTE KOMPONENTE
 
@@ -49,6 +49,16 @@ import { AppModal } from '../shared/AppModal';
 
 ---
 
+### AdminDialog
+
+**Pfad:** `src/components/admin/shared/AdminDialog.tsx`
+
+Modal für Admin-Bereich (nutzt intern AppModal-Patterns).
+
+---
+
+## 🎨 Layout Components
+
 ### PageLayout
 
 **Pfad:** `src/components/shared/PageLayout.tsx`
@@ -65,13 +75,7 @@ Navigation-Header für Unterseiten mit Back-Button.
 
 ---
 
-### AdminDialog
-
-**Pfad:** `src/components/admin/shared/AdminDialog.tsx`
-
-Modal für Admin-Bereich (nutzt intern AppModal-Patterns).
-
----
+## 📊 Admin Components
 
 ### AdminStatCard
 
@@ -81,7 +85,7 @@ Statistik-Karte für Admin-Dashboard.
 
 ---
 
-## Widget Components
+## 🧩 Widget Components
 
 **Pfad:** `src/components/widgets/SharedWidgetComponents.tsx`
 
